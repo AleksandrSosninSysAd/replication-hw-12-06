@@ -121,3 +121,10 @@ Master-slave настроена и проверена: Replica_IO_Running=Yes, R
 
 ## Задание 3* (дополнительное)
 Master-master в этой сдаче не выполняется (optional, на зачёт не влияет).
+
+
+## Скриншоты (дополнение к транскрипту)
+![docker ps](img/1-docker-ps.png)
+![replica status](img/2-replica-status.png)
+![master status](img/3-master-status.png)
+![read-only proof](img/4-read-only.png)
